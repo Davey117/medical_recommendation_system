@@ -1,0 +1,5 @@
+Split,Percentage,Count
+Original Total,100.0,1904
+Training Set,79.98949579831933,1523
+Testing Set,20.010504201680675,381
+Training Set (Balanced via SMOTE),92.64705882352942,1764

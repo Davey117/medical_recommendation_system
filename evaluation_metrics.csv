@@ -1,0 +1,10 @@
+Metric,Value
+Accuracy,0.6115485564304461
+Class_0_Precision,0.6834170854271356
+Class_0_Recall,0.6153846153846154
+Class_0_F1,0.6476190476190476
+Class_0_Support,221.0
+Class_1_Precision,0.532967032967033
+Class_1_Recall,0.60625
+Class_1_F1,0.5672514619883041
+Class_1_Support,160.0
